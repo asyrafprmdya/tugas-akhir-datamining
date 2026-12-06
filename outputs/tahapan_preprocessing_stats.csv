@@ -1,0 +1,4 @@
+Tahap,Total Token,Kosakata Unik,Rata-rata Token/Komentar,Komentar Tanpa Token
+1. Tokenisasi,672586,36113,16.05,430
+2. Stopword Removal,527139,35989,12.58,461
+3. Stemming,527139,33566,12.58,461

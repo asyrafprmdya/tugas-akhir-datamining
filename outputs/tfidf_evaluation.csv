@@ -1,0 +1,4 @@
+Skenario,Ukuran Kosakata,Sparsity,Fitur Aktif/Teks,Teks Kosong (%),Rata-rata Bobot,Bobot Maks,Rata-rata Cos-Sim Antarteks,Rata-rata Cos-Sim Tetangga Terdekat,Teks dengan NN Cos-Sim >= 0.8 (%),Waktu Fit (s)
+Skenario A: Kata Unigram (Baseline),10000,0.99868,13.22,1.47,0.2339,1.0,0.0147,0.3851,5.27,0.67
+Skenario B: Kata Unigram + Bigram,10000,0.99831,16.9,1.88,0.2064,1.0,0.0107,0.3785,5.17,2.03
+Skenario C: Karakter n-gram (3-5),10000,0.98446,155.37,0.36,0.0685,1.0,0.0362,0.4223,3.47,4.99

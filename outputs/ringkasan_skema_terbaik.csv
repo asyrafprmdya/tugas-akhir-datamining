@@ -1,0 +1,4 @@
+Peringkat,Skenario,Epsilon,Min Samples,Jumlah Klaster,Jumlah Noise,Noise (%),Cakupan Berbobot (%),Silhouette,DBI,Skor Rata-rata Peringkat
+1,Skenario B: Kata Unigram + Bigram,0.2,5,159,14036,93.57,14.43,0.7907,0.5762,1.0
+2,Skenario A: Kata Unigram (Baseline),0.2,5,125,13967,93.11,15.05,0.6255,0.8841,2.0
+3,Skenario C: Karakter n-gram (3-5),0.2,5,142,13894,92.63,17.99,0.4542,0.9798,4.5
